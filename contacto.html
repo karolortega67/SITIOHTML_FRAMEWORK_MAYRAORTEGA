@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Accesibilidad Web</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+    main {
+      flex: 1;
+      padding: 20px 0;
+    }
+    .card:focus {
+      outline: 3px solid #0d6efd;
+      box-shadow: 0 0 10px rgba(13,110,253,0.5);
+    }
+    .contact-img {
+      max-width: 150px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1 class="text-center my-3">Contacto y Sugerencias</h1>
+
+  <!-- Navbar responsive -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Accesibilidad Web</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="conceptos.html">Conceptos</a></li>
+          <li class="nav-item"><a class="nav-link" href="herramientas.html">Herramientas</a></li>
+          <li class="nav-item"><a class="nav-link" href="ejemplos.html">Ejemplos</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="container d-flex justify-content-center">
+  <div class="card shadow p-4 col-md-6" tabindex="0">
+    <!-- Imagen opcional -->
+    <img src="images/contacto.jpg" alt="Icono de contacto" class="contact-img mx-auto d-block">
+
+    <h2 class="text-center mb-3"><i class="bi bi-envelope-fill text-primary"></i> Envíanos tus comentarios</h2>
+
+    <form action="karolortega67@gmail.com" method="post">
+      <div class="mb-3">
+        <label for="nombre" class="form-label">Nombre:</label>
+        <input type="text" class="form-control" id="nombre" name="nombre" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="correo" class="form-label">Correo:</label>
+        <input type="email" class="form-control" id="correo" name="correo" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="mensaje" class="form-label">Mensaje:</label>
+        <textarea class="form-control" id="mensaje" name="mensaje" rows="4" required></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary w-100"><i class="bi bi-send-fill"></i> Enviar</button>
+    </form>
+  </div>
+</main>
+
+<footer class="text-center mt-4 mb-2">
+  <p>&copy; 2026 Mayra Ortega. Todos los derechos reservados.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+

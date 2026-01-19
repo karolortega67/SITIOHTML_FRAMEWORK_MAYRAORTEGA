@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejemplos Prácticos - Accesibilidad Web</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <style>
+    html, body {
+      height: 100%;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+      font-family: Arial, sans-serif;
+    }
+    main {
+      flex: 1;
+      padding: 20px 0;
+    }
+    .card:focus {
+      outline: 3px solid #0d6efd;
+      box-shadow: 0 0 10px rgba(13, 110, 253, 0.5);
+    }
+    .example-img {
+      max-width: 250px;
+      margin-top: 10px;
+      border-radius: 10px;
+    }
+    .principal-img {
+      max-width: 500px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1 class="text-center my-3">Ejemplos Prácticos</h1>
+
+  <!-- Navbar responsive -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Accesibilidad Web</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="conceptos.html">Conceptos</a></li>
+          <li class="nav-item"><a class="nav-link" href="herramientas.html">Herramientas</a></li>
+          <li class="nav-item"><a class="nav-link active" href="ejemplos.html">Ejemplos</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="container text-center">
+  <!-- Imagen principal -->
+  <img src="images/ejemplo.jpg" alt="Ejemplos de accesibilidad web" class="img-fluid principal-img">
+  <p>
+    Aquí mostramos ejemplos prácticos de cómo implementar accesibilidad en sitios web.
+  </p>
+
+  <div class="row row-cols-1 row-cols-md-2 g-4 mt-3">
+    <!-- Ejemplo 1: Formulario accesible -->
+    <div class="col">
+      <div class="card h-100 shadow p-3" tabindex="0">
+        <h3><i class="bi bi-pencil-square text-primary"></i> Formulario Accesible</h3>
+        <p>Cada campo tiene su etiqueta <code>label</code> correctamente asociada, permitiendo navegación clara con teclado.</p>
+        <img src="images/formulario.jpg" alt="Ejemplo de formulario accesible" class="example-img">
+      </div>
+    </div>
+
+    <!-- Ejemplo 2: Imágenes con alt -->
+    <div class="col">
+      <div class="card h-100 shadow p-3" tabindex="0">
+        <h3><i class="bi bi-image-fill text-success"></i> Imágenes con Alt</h3>
+        <p>Todas las imágenes incluyen el atributo <code>alt</code> descriptivo para lectores de pantalla.</p>
+        <img src="images/alt.jpg" alt="Ejemplo de imagen accesible" class="example-img">
+      </div>
+    </div>
+
+    <!-- Ejemplo 3: Contraste adecuado -->
+    <div class="col">
+      <div class="card h-100 shadow p-3" tabindex="0">
+        <h3><i class="bi bi-eyedropper text-warning"></i> Contraste Adecuado</h3>
+        <p>Se asegura que los colores de fondo y texto tengan suficiente contraste para facilitar la lectura.</p>
+        <img src="images/contraste.jpg" alt="Ejemplo de contraste de colores" class="example-img">
+      </div>
+    </div>
+
+    <!-- Ejemplo 4: Navegación clara -->
+    <div class="col">
+      <div class="card h-100 shadow p-3" tabindex="0">
+        <h3><i class="bi bi-compass-fill text-danger"></i> Navegación Clara</h3>
+        <p>Menús y enlaces estructurados para que los usuarios encuentren información fácilmente.</p>
+        <img src="images/navegacion.jpg" alt="Ejemplo de navegación clara" class="example-img">
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="text-center mt-4 mb-2">
+  <p>&copy; 2026 Mayra Ortega. Todos los derechos reservados.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
